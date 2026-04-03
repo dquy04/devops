@@ -76,7 +76,7 @@ app.put('/api/expenses/:id', async (req, res) => {
     );
 
     if (result.affectedRows === 0) {
-      return res.status(404).json({ message: 'Không tìm thấy khoản chi.' });
+      return res.status(404).json({ message: 'Không tìm thấy khoản chi nào.' });
     }
 
     const [rows] = await pool.query(
