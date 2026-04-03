@@ -6,7 +6,7 @@
 - Có endpoint `/health`
 - Có `.env`
 - Có Dockerfile cho Backend và Frontend
-- Có `docker-compose.yml`
+- Có `docker-compose.yml` .....
 
 ## 1. Chức năng chính
 - Thêm khoản chi
